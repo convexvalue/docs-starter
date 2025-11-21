@@ -23,7 +23,8 @@
           "terminal/split-panes",
           "terminal/tabs",
           "terminal/left-pane",
-          "terminal/global-symbol"
+          "terminal/global-symbol",
+          "terminal/sidebar"
         ]
       },
       {
