@@ -24,7 +24,8 @@
           "terminal/tabs",
           "terminal/left-pane",
           "terminal/global-symbol",
-          "terminal/sidebar"
+          "terminal/sidebar",
+          "terminal/modules"
         ]
       },
       {
