@@ -1,0 +1,321 @@
+# Data Parameter Reference
+
+## Options Parameters
+
+These are parameters available on an option-contract level.
+
+<table>
+    <tbody>
+        <tr><td>opt_kind</td><td>Option kind - (Call or Put)</td></tr>
+        <tr><td>expiration</td><td>Expiration date in "day id" format (days since epoch)</td></tr>
+        <tr><td>multiplier</td><td>Option Contract multiplier</td></tr>
+        <tr><td>product</td><td>Futures grouping (for example -  ES)</td></tr>
+        <tr><td>mmy</td><td>Expiration in string format</td></tr>
+        <tr><td>last_trade</td><td>Date of last trade</td></tr>
+        <tr><td>strike</td><td>Strike</td></tr>
+        <tr><td>g_time</td><td>Timestamp of last Greeks Update</td></tr>
+        <tr><td>theo</td><td>Theoretical Price</td></tr>
+        <tr><td>volatility</td><td>Volatility</td></tr>
+        <tr><td>delta</td><td>Delta</td></tr>
+        <tr><td>gamma</td><td>Gamma</td></tr>
+        <tr><td>theta</td><td>Theta</td></tr>
+        <tr><td>rho</td><td>Rho</td></tr>
+        <tr><td>vega</td><td>Vega</td></tr>
+        <tr><td>event_time</td><td>Timestamp of last Profile Update</td></tr>
+        <tr><td>day_id</td><td>Current "day id"</td></tr>
+        <tr><td>day_open_price</td><td>Day Open Price</td></tr>
+        <tr><td>day_high_price</td><td>Day High Price</td></tr>
+        <tr><td>day_low_price</td><td>Day Low Price</td></tr>
+        <tr><td>day_close_price</td><td>Day Close Price</td></tr>
+        <tr><td>day_close_price_type</td><td>Day Close Price Type</td></tr>
+        <tr><td>prev_day_id</td><td>Previous "day id"</td></tr>
+        <tr><td>prev_day_close_price</td><td>Previous Day Close Price</td></tr>
+        <tr><td>prev_day_close_price_type</td><td>Previous Day Close Price type</td></tr>
+        <tr><td>prev_day_volume</td><td>Previous Day Volume</td></tr>
+        <tr><td>oi</td><td>Open Interest</td></tr>
+        <tr><td>oi_ch</td><td>Open Interest Change</td></tr>
+        <tr><td>bid_time</td><td>Latest Bid Timestamp</td></tr>
+        <tr><td>bid_exchange_code</td><td>Latest Bid Exchange Code</td></tr>
+        <tr><td>bid_price</td><td>Latest Bid Price</td></tr>
+        <tr><td>bid_size</td><td>Latest Bid Size</td></tr>
+        <tr><td>ask_time</td><td>Latest Ask Timestamp</td></tr>
+        <tr><td>ask_exchange_code</td><td>Latest Ask Exchange Code</td></tr>
+        <tr><td>ask_price</td><td>Latest Ask Price</td></tr>
+        <tr><td>ask_size</td><td>Latest Ask Size</td></tr>
+        <tr><td>t_time</td><td>Latest Trade Timestamp</td></tr>
+        <tr><td>exchange_code</td><td>Latest Trade Exchange Code</td></tr>
+        <tr><td>price</td><td>Latest Trade Price</td></tr>
+        <tr><td>change</td><td>Change in Price since Open according to Latest Trade</td></tr>
+        <tr><td>size</td><td>Latest Trade Size</td></tr>
+        <tr><td>t_day_id</td><td>Trade "day id"</td></tr>
+        <tr><td>day_volume</td><td>Day Volume</td></tr>
+        <tr><td>day_turnover</td><td>Day Turnover</td></tr>
+        <tr><td>tick_direction</td><td>Latest Trade Tick Direction</td></tr>
+        <tr><td>spread</td><td>Latest Bid-Ask Spread</td></tr>
+        <tr><td>value</td><td>Day Sum of Value Traded (Premium)</td></tr>
+        <tr><td>volm</td><td>Day Sum of Volume Traded</td></tr>
+        <tr><td>deltas</td><td>Day Sum of Deltas Traded (captured at moment of trade)</td></tr>
+        <tr><td>gammas</td><td>Day Sum of Gammas Traded (captured at moment of trade)</td></tr>
+        <tr><td>vegas</td><td>Day Sum of Vegas Traded (captured at moment of trade)</td></tr>
+        <tr><td>thetas</td><td>Day Sum of Thetas Traded (captured at moment of trade)</td></tr>
+        <tr><td>rhos</td><td>Day Sum of Rhos Traded (captured at moment of trade)</td></tr>
+        <tr><td>value_buy</td><td>Day Sum of Buy Value Traded</td></tr>
+        <tr><td>volm_buy</td><td>Day Sum of Buy Volume Traded</td></tr>
+        <tr><td>deltas_buy</td><td>Day Sum of Buy Deltas Traded</td></tr>
+        <tr><td>gammas_buy</td><td>Day Sum of Buy Gammas Traded</td></tr>
+        <tr><td>vegas_buy</td><td>Day Sum of Buy Vegas Traded</td></tr>
+        <tr><td>thetas_buy</td><td>Day Sum of Buy Thetas Traded</td></tr>
+        <tr><td>rhos_buy</td><td>Day Sum of Buy Rhos Traded</td></tr>
+        <tr><td>value_sell</td><td>Day Sum of Sell Value Traded</td></tr>
+        <tr><td>volm_sell</td><td>Day Sum of Sell Volume Traded</td></tr>
+        <tr><td>deltas_sell</td><td>Day Sum of Sell Deltas Traded</td></tr>
+        <tr><td>gammas_sell</td><td>Day Sum of Sell Gammas Traded</td></tr>
+        <tr><td>vegas_sell</td><td>Day Sum of Sell Vegas Traded</td></tr>
+        <tr><td>thetas_sell</td><td>Day Sum of Sell Thetas Traded</td></tr>
+        <tr><td>rhos_sell</td><td>Day Sum of Sell Rhos Traded</td></tr>
+        <tr><td>value_und</td><td>Day Sum of Undefined Value Traded</td></tr>
+        <tr><td>volm_und</td><td>Day Sum of Undefined Volume Traded</td></tr>
+        <tr><td>deltas_und</td><td>Day Sum of Undefined Deltas Traded</td></tr>
+        <tr><td>gammas_und</td><td>Day Sum of Undefined Gammas Traded</td></tr>
+        <tr><td>vegas_und</td><td>Day Sum of Undefined Vegas Traded</td></tr>
+        <tr><td>thetas_und</td><td>Day Sum of Undefined Thetas Traded</td></tr>
+        <tr><td>rhos_und</td><td>Day Sum of Rhos Value Traded</td></tr>
+        <tr><td>value_bs</td><td>Day Sum of Buy Value minus Sell Value Traded</td></tr>
+        <tr><td>volm_bs</td><td>Day Sum of Buy Volume minus Sell Volume Traded</td></tr>
+        <tr><td>expiration_ts</td><td>Timestamp of Expiration Date</td></tr>
+        <tr><td>vanna</td><td>Vanna</td></tr>
+        <tr><td>vomma</td><td>Vomma</td></tr>
+        <tr><td>charm</td><td>Charm</td></tr>
+        <tr><td>dxoi</td><td>Delta multiplied by Open Interest</td></tr>
+        <tr><td>gxoi</td><td>Gamma multiplied by Open Interest</td></tr>
+        <tr><td>vxoi</td><td>Vega multiplied by Open Interest</td></tr>
+        <tr><td>txoi</td><td>Theta multiplied by Open Interest</td></tr>
+        <tr><td>vannaxoi</td><td>Vanna multiplied by Open Interest</td></tr>
+        <tr><td>vommaxoi</td><td>Vomma multiplied by Open Interest</td></tr>
+        <tr><td>charmxoi</td><td>Charm multiplied by Open Interest</td></tr>
+        <tr><td>gxvolm</td><td>Gamma multiplied by Volume</td></tr>
+        <tr><td>vxvolm</td><td>Vega multiplied by Volume</td></tr>
+        <tr><td>txvolm</td><td>Theta multiplied by Volume</td></tr>
+        <tr><td>vannaxvolm</td><td>Vanna multiplied by Volume</td></tr>
+        <tr><td>vommaxvolm</td><td>Vomma multiplied by Volume</td></tr>
+        <tr><td>charmxvolm</td><td>Charm multiplied by Volume</td></tr>
+        <tr><td>dxvolm</td><td>Delta multiplied by Volume</td></tr>
+        <tr><td>volm_5m</td><td>Volume Traded - last 5 minutes</td></tr>
+        <tr><td>value_5m</td><td>Value Traded - last 5 minutes</td></tr>
+        <tr><td>volmbs_5m</td><td>Volume of Buys minus Sells - last 5 minutes</td></tr>
+        <tr><td>valuebs_5m</td><td>Value of Buys minus Sells - last 5 minutes</td></tr>
+        <tr><td>volm_15m</td><td>Volume Traded - last 15 minutes</td></tr>
+        <tr><td>value_15m</td><td>Value Traded - last 15 minutes</td></tr>
+        <tr><td>volmbs_15m</td><td>Volume of Buys minus Sells - last 15 minutes</td></tr>
+        <tr><td>valuebs_15m</td><td>Value of Buys minus Sells - last 15 minutes</td></tr>
+        <tr><td>volm_30m</td><td>Volume Traded - last 30 minutes</td></tr>
+        <tr><td>value_30m</td><td>Value Traded - last 30 minutes</td></tr>
+        <tr><td>volmbs_30m</td><td>Volume of Buys minus Sells - last 30 minutes</td></tr>
+        <tr><td>valuebs_30m</td><td>Value of Buys minus Sells - last 30 minutes</td></tr>
+        <tr><td>volm_60m</td><td>Volume Traded - last 60 minutes</td></tr>
+        <tr><td>value_60m</td><td>Value Traded - last 60 minutes</td></tr>
+        <tr><td>volmbs_60m</td><td>Volume of Buys minus Sells - last 60 minutes</td></tr>
+        <tr><td>valuebs_60m</td><td>Value of Buys minus Sells - last 60 minutes</td></tr>
+    </tbody>
+</table>
+
+## Underlying Parameters
+
+These are parameters available on an underlying level.
+
+<table>
+    <tbody>
+        <tr><td>event_time</td><td>Timestamp of last Profile Update</td></tr>
+        <tr><td>day_id</td><td>Current "day id"</td></tr>
+        <tr><td>day_open_price</td><td>Day Open Price</td></tr>
+        <tr><td>day_high_price</td><td>Day High Price</td></tr>
+        <tr><td>day_low_price</td><td>Day Low Price</td></tr>
+        <tr><td>day_close_price</td><td>Day Close Price</td></tr>
+        <tr><td>day_close_price_type</td><td>Day Close Price Type</td></tr>
+        <tr><td>prev_day_id</td><td>Previous "day id"</td></tr>
+        <tr><td>prev_day_close_price</td><td>Previous Day Close Price</td></tr>
+        <tr><td>prev_day_close_price_type</td><td>Previous Day Close Price type</td></tr>
+        <tr><td>prev_day_volume</td><td>Previous Day Volume</td></tr>
+        <tr><td>oi</td><td>Open Interest</td></tr>
+        <tr><td>t_time</td><td>Latest Trade Timestamp</td></tr>
+        <tr><td>exchange_code</td><td>Latest Trade Exchange Code</td></tr>
+        <tr><td>price</td><td>Latest Trade Price</td></tr>
+        <tr><td>change</td><td>Change in Price since Open according to Latest Trade</td></tr>
+        <tr><td>size</td><td>Latest Trade Size</td></tr>
+        <tr><td>t_day_id</td><td>Trade "day id"</td></tr>
+        <tr><td>day_volume</td><td>Day Volume</td></tr>
+        <tr><td>day_turnover</td><td>Day Turnover</td></tr>
+        <tr><td>tick_direction</td><td>Latest Trade Tick Direction</td></tr>
+        <tr><td>bid_time</td><td>Latest Bid Timestamp</td></tr>
+        <tr><td>bid_exchange_code</td><td>Latest Bid Exchange Code</td></tr>
+        <tr><td>bid_price</td><td>Latest Bid Price</td></tr>
+        <tr><td>bid_size</td><td>Latest Bid Size</td></tr>
+        <tr><td>ask_time</td><td>Latest Ask Timestamp</td></tr>
+        <tr><td>ask_exchange_code</td><td>Latest Ask Exchange Code</td></tr>
+        <tr><td>ask_price</td><td>Latest Ask Price</td></tr>
+        <tr><td>ask_size</td><td>Latest Ask Size</td></tr>
+        <tr><td>spread</td><td>Latest Bid-Ask Spread</td></tr>
+        <tr><td>u_time</td><td>Timestamp of last Underlying Volatility Update</td></tr>
+        <tr><td>volatility</td><td>Volatility</td></tr>
+        <tr><td>front_volatility</td><td>Front Volatility</td></tr>
+        <tr><td>back_volatility</td><td>Back Volatility</td></tr>
+        <tr><td>call_volume</td><td>Call Volume</td></tr>
+        <tr><td>put_volume</td><td>Put Volume</td></tr>
+        <tr><td>put_call_ratio</td><td>Put/Call Ratio</td></tr>
+        <tr><td>option_volume</td><td>Option Volume</td></tr>
+        <tr><td>high_52_week_price</td><td>High 52-Week Price</td></tr>
+        <tr><td>low_52_week_price</td><td>Low 52-Week Price</td></tr>
+        <tr><td>value</td><td>Day Sum of Value Traded (Premium)</td></tr>
+        <tr><td>volm</td><td>Day Sum of Volume Traded</td></tr>
+        <tr><td>deltas</td><td>Day Sum of Deltas Traded (captured at moment of trade)</td></tr>
+        <tr><td>gammas</td><td>Day Sum of Gammas Traded (captured at moment of trade)</td></tr>
+        <tr><td>vegas</td><td>Day Sum of Vegas Traded (captured at moment of trade)</td></tr>
+        <tr><td>thetas</td><td>Day Sum of Thetas Traded (captured at moment of trade)</td></tr>
+        <tr><td>rhos</td><td>Day Sum of Rhos Traded (captured at moment of trade)</td></tr>
+        <tr><td>value_buy</td><td>Day Sum of Buy Value Traded</td></tr>
+        <tr><td>volm_buy</td><td>Day Sum of Buy Volume Traded</td></tr>
+        <tr><td>deltas_buy</td><td>Day Sum of Buy Deltas Traded</td></tr>
+        <tr><td>gammas_buy</td><td>Day Sum of Buy Gammas Traded</td></tr>
+        <tr><td>vegas_buy</td><td>Day Sum of Buy Vegas Traded</td></tr>
+        <tr><td>thetas_buy</td><td>Day Sum of Buy Thetas Traded</td></tr>
+        <tr><td>rhos_buy</td><td>Day Sum of Buy Rhos Traded</td></tr>
+        <tr><td>value_call_buy</td><td>Day Sum of Call Buy Value Traded</td></tr>
+        <tr><td>volm_call_buy</td><td>Day Sum of Call Buy Volume Traded</td></tr>
+        <tr><td>deltas_call_buy</td><td>Day Sum of Call Buy Deltas Traded</td></tr>
+        <tr><td>gammas_call_buy</td><td>Day Sum of Call Buy Gammas Traded</td></tr>
+        <tr><td>vegas_call_buy</td><td>Day Sum of Call Buy Vegas Traded</td></tr>
+        <tr><td>thetas_call_buy</td><td>Day Sum of Call Buy Thetas Traded</td></tr>
+        <tr><td>rhos_call_buy</td><td>Day Sum of Call Buy Rhos Traded</td></tr>
+        <tr><td>value_put_buy</td><td>Day Sum of Put Buy Value Traded</td></tr>
+        <tr><td>volm_put_buy</td><td>Day Sum of Put Buy Volume Traded</td></tr>
+        <tr><td>deltas_put_buy</td><td>Day Sum of Put Buy Deltas Traded</td></tr>
+        <tr><td>gammas_put_buy</td><td>Day Sum of Put Buy Gammas Traded</td></tr>
+        <tr><td>vegas_put_buy</td><td>Day Sum of Put Buy Vegas Traded</td></tr>
+        <tr><td>thetas_put_buy</td><td>Day Sum of Put Buy Thetas Traded</td></tr>
+        <tr><td>rhos_put_buy</td><td>Day Sum of Put Buy Rhos Traded</td></tr>
+        <tr><td>value_sell</td><td>Day Sum of Sell Value Traded</td></tr>
+        <tr><td>volm_sell</td><td>Day Sum of Sell Volume Traded</td></tr>
+        <tr><td>deltas_sell</td><td>Day Sum of Sell Deltas Traded</td></tr>
+        <tr><td>gammas_sell</td><td>Day Sum of Sell Gammas Traded</td></tr>
+        <tr><td>vegas_sell</td><td>Day Sum of Sell Vegas Traded</td></tr>
+        <tr><td>thetas_sell</td><td>Day Sum of Sell Thetas Traded</td></tr>
+        <tr><td>rhos_sell</td><td>Day Sum of Sell Rhos Traded</td></tr>
+        <tr><td>value_call_sell</td><td>Day Sum of Call Sell Value Traded</td></tr>
+        <tr><td>volm_call_sell</td><td>Day Sum of Call Sell Volume Traded</td></tr>
+        <tr><td>deltas_call_sell</td><td>Day Sum of Call Sell Deltas Traded</td></tr>
+        <tr><td>gammas_call_sell</td><td>Day Sum of Call Sell Gammas Traded</td></tr>
+        <tr><td>vegas_call_sell</td><td>Day Sum of Call Sell Vegas Traded</td></tr>
+        <tr><td>thetas_call_sell</td><td>Day Sum of Call Sell Thetas Traded</td></tr>
+        <tr><td>rhos_call_sell</td><td>Day Sum of Call Sell Rhos Traded</td></tr>
+        <tr><td>value_put_sell</td><td>Day Sum of Put Sell Value Traded</td></tr>
+        <tr><td>volm_put_sell</td><td>Day Sum of Put Sell Volume Traded</td></tr>
+        <tr><td>deltas_put_sell</td><td>Day Sum of Put Sell Deltas Traded</td></tr>
+        <tr><td>gammas_put_sell</td><td>Day Sum of Put Sell Gammas Traded</td></tr>
+        <tr><td>vegas_put_sell</td><td>Day Sum of Put Sell Vegas Traded</td></tr>
+        <tr><td>thetas_put_sell</td><td>Day Sum of Put Sell Thetas Traded</td></tr>
+        <tr><td>rhos_put_sell</td><td>Day Sum of Put Sell Rhos Traded</td></tr>
+        <tr><td>value_und</td><td>Day Sum of Undefined Value Traded</td></tr>
+        <tr><td>volm_und</td><td>Day Sum of Undefined Volume Traded</td></tr>
+        <tr><td>deltas_und</td><td>Day Sum of Undefined Deltas Traded</td></tr>
+        <tr><td>gammas_und</td><td>Day Sum of Undefined Gammas Traded</td></tr>
+        <tr><td>vegas_und</td><td>Day Sum of Undefined Vegas Traded</td></tr>
+        <tr><td>thetas_und</td><td>Day Sum of Undefined Thetas Traded</td></tr>
+        <tr><td>rhos_und</td><td>Day Sum of Undefined Rhos Traded</td></tr>
+        <tr><td>value_call_und</td><td>Day Sum of Call Undefined Value Traded</td></tr>
+        <tr><td>volm_call_und</td><td>Day Sum of Call Undefined Volume Traded</td></tr>
+        <tr><td>deltas_call_und</td><td>Day Sum of Call Undefined Deltas Traded</td></tr>
+        <tr><td>gammas_call_und</td><td>Day Sum of Call Undefined Gammas Traded</td></tr>
+        <tr><td>vegas_call_und</td><td>Day Sum of Call Undefined Vegas Traded</td></tr>
+        <tr><td>thetas_call_und</td><td>Day Sum of Call Undefined Thetas Traded</td></tr>
+        <tr><td>rhos_call_und</td><td>Day Sum of Call Undefined Rhos Traded</td></tr>
+        <tr><td>value_put_und</td><td>Day Sum of Put Undefined Value Traded</td></tr>
+        <tr><td>volm_put_und</td><td>Day Sum of Put Undefined Volume Traded</td></tr>
+        <tr><td>deltas_put_und</td><td>Day Sum of Put Undefined Deltas Traded</td></tr>
+        <tr><td>gammas_put_und</td><td>Day Sum of Put Undefined Gammas Traded</td></tr>
+        <tr><td>vegas_put_und</td><td>Day Sum of Put Undefined Vegas Traded</td></tr>
+        <tr><td>thetas_put_und</td><td>Day Sum of Put Undefined Thetas Traded</td></tr>
+        <tr><td>rhos_put_und</td><td>Day Sum of Put Undefined Rhos Traded</td></tr>
+        <tr><td>value_bs</td><td>Value of all Buys minus Sells</td></tr>
+        <tr><td>volm_bs</td><td>Volume of all Buys minus Sells</td></tr>
+        <tr><td>flowratio</td><td>(Value of Call Buys + Value of Put Sells) / (Value of Put Buys + Value of Call Sells)</td></tr>
+        <tr><td>vflowratio</td><td>(Volume of Call Buys + Volume of Put Sells) / (Volume of Put Buys + Volume of Call Sells)</td></tr>
+        <tr><td>value_call_ratio</td><td>(Value of Call Buys)/(Value of Call Sells)</td></tr>
+        <tr><td>value_put_ratio</td><td>(Value of Put Buys)/(Value of Put Sells)</td></tr>
+        <tr><td>volm_call_ratio</td><td>(Volume of Call Buys)/(Volume of Call Sells)</td></tr>
+        <tr><td>volm_put_ratio</td><td>(Volume of Put Buys)/(Volume of Put Sells)</td></tr>
+        <tr><td>dxoi</td><td>Delta multiplied by Open Interest</td></tr>
+        <tr><td>gxoi</td><td>Gamma multiplied by Open Interest</td></tr>
+        <tr><td>vxoi</td><td>Vega multiplied by Open Interest</td></tr>
+        <tr><td>txoi</td><td>Theta multiplied by Open Interest</td></tr>
+        <tr><td>vannaxoi</td><td>Vanna multiplied by Open Interest</td></tr>
+        <tr><td>charmxoi</td><td>Charm multiplied by Open Interest</td></tr>
+        <tr><td>gxvolm</td><td>Gamma multiplied by Volume</td></tr>
+        <tr><td>vxvolm</td><td>Vega multiplied by Volume</td></tr>
+        <tr><td>txvolm</td><td>Theta multiplied by Volume</td></tr>
+        <tr><td>vannaxvolm</td><td>Vanna multiplied by Volume</td></tr>
+        <tr><td>charmxvolm</td><td>Charm multiplied by Volume</td></tr>
+        <tr><td>dxvolm</td><td>Delta multiplied by Volume</td></tr>
+    </tbody>
+</table>
+
+## Flowchart Parameters
+
+The flowchart module has all 'Underlying Parameters' shown above, as well as the following:
+
+<table>
+    <tbody>
+        <tr><td>call_dxoi</td><td>Delta multiplied by Open Interest (Calls Only)</td></tr>
+        <tr><td>call_gxoi</td><td>Gamma multiplied by Open Interest (Calls Only)</td></tr>
+        <tr><td>call_vxoi</td><td>Vega multiplied by Open Interest (Calls Only)</td></tr>
+        <tr><td>call_txoi</td><td>Theta multiplied by Open Interest (Calls Only)</td></tr>
+        <tr><td>put_dxoi</td><td>Delta multiplied by Open Interest (Puts Only)</td></tr>
+        <tr><td>put_gxoi</td><td>Gamma multiplied by Open Interest (Puts Only)</td></tr>
+        <tr><td>put_vxoi</td><td>Vega multiplied by Open Interest (Puts Only)</td></tr>
+        <tr><td>put_txoi</td><td>Theta multiplied by Open Interest (Puts Only)</td></tr>
+        <tr><td>value_call_bs</td><td>Value of Buys minus Sells (Calls Only)</td></tr>
+        <tr><td>value_put_bs</td><td>Value of Buys minus Sells (Puts Only)</td></tr>
+        <tr><td>volm_call_bs</td><td>Volume of Buys minus Sells (Calls Only)</td></tr>
+        <tr><td>volm_put_bs</td><td>Volume of Buys minus Sells (Puts Only)</td></tr>
+        <tr><td>flownet</td><td>(Value of Call Buys + Value of Put Sells - Value of Call Sells - Value of Put Buys)</td></tr>
+        <tr><td>vflownet</td><td>(Volume of Call Buys + Volume of Put Sells - Volume of Call Sells - Volume of Put Buys)</td></tr>
+        <tr><td>prop1</td><td>Proprietary</td></tr>
+        <tr><td>prop2</td><td>Proprietary</td></tr>
+        <tr><td>prop3</td><td>Proprietary</td></tr>
+        <tr><td>prop4</td><td>Proprietary</td></tr>
+    </tbody>
+</table>
+
+## Time and Sale Parameters
+
+These are parameters available on time and sales entry (`tas` module).
+
+<table>
+    <tbody>
+        <tr><td>symbol</td><td>Option Symbol</td></tr>
+        <tr><td>event_flags</td><td>transactional event flags</td></tr>
+        <tr><td>index</td><td>unique per-symbol index of this time and sale event</td></tr>
+        <tr><td>time</td><td>timestamp</td></tr>
+        <tr><td>sequence</td><td>sequence number of this event to distinguish events that have the same time</td></tr>
+        <tr><td>exchange_code</td><td>exchange code of this time and sale event</td></tr>
+        <tr><td>price</td><td>price of this time and sale event</td></tr>
+        <tr><td>size</td><td>size of this time and sale event</td></tr>
+        <tr><td>bid_price</td><td>the current bid price on the market when this time and sale event had occurred</td></tr>
+        <tr><td>ask_price</td><td>the current ask price on the market when this time and sale event had occurred</td></tr>
+        <tr><td>exchange_sale_conditions</td><td>sale conditions provided for this event by data feed</td></tr>
+        <tr><td>trade_through_exempt</td><td></td></tr>
+        <tr><td>aggressor_side</td><td>aggressor side of this time and sale event</td></tr>
+        <tr><td>spread_leg</td><td>whether this event represents a spread leg</td></tr>
+        <tr><td>extended_trading_hours</td><td>whether this event represents an extended trading hours sale</td></tr>
+        <tr><td>valid_tick</td><td>whether this event represents a valid intraday tick</td></tr>
+        <tr><td>tas_type</td><td>type of this time and sale event</td></tr>
+        <tr><td>value</td><td>Price x size x multiplier</td></tr>
+        <tr><td>spot</td><td>Spot price of underlying at time of event</td></tr>
+        <tr><td>gamma</td><td>gamma</td></tr>
+        <tr><td>delta</td><td>delta</td></tr>
+        <tr><td>vega</td><td>vega</td></tr>
+        <tr><td>theta</td><td>theta</td></tr>
+        <tr><td>rho</td><td>rho</td></tr>
+        <tr><td>volatility</td><td>volatility</td></tr>
+        <tr><td>theo</td><td>Theoretical Price</td></tr>
+    </tbody>
+</table>
