@@ -29,6 +29,16 @@
         ]
       },
       {
+        "group": "Modules",
+        "pages": [
+          "modules/ip",
+          "modules/flow",
+          "modules/tas",
+          "modules/terms",
+          "modules/map"
+        ]
+      },
+      {
         "group": "Writing content",
         "pages": [
           "essentials/markdown",
