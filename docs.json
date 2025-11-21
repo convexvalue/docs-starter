@@ -19,7 +19,9 @@
       {
         "group": "The Terminal",
         "pages": [
-          "terminal/first-dashboard"
+          "terminal/first-dashboard",
+          "terminal/split-panes",
+          "terminal/tabs"
         ]
       },
       {
