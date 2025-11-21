@@ -21,7 +21,8 @@
         "pages": [
           "terminal/first-dashboard",
           "terminal/split-panes",
-          "terminal/tabs"
+          "terminal/tabs",
+          "terminal/left-pane"
         ]
       },
       {
