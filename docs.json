@@ -13,41 +13,42 @@
       {
         "group": "Getting started",
         "pages": [
-          "index"
+          "docs/index",
+          "docs/start"
         ]
       },
       {
         "group": "The Terminal",
         "pages": [
-          "terminal/first-dashboard",
-          "terminal/split-panes",
-          "terminal/tabs",
-          "terminal/left-pane",
-          "terminal/global-symbol",
-          "terminal/sidebar",
-          "terminal/modules"
+          "docs/terminal/first-dashboard",
+          "docs/terminal/split-panes",
+          "docs/terminal/tabs",
+          "docs/terminal/left-pane",
+          "docs/terminal/global-symbol",
+          "docs/terminal/sidebar",
+          "docs/terminal/modules"
         ]
       },
       {
         "group": "Modules",
         "pages": [
-          "modules/ip",
-          "modules/flow",
-          "modules/tas",
-          "modules/terms",
-          "modules/map"
+          "docs/modules/ip",
+          "docs/modules/flow",
+          "docs/modules/tas",
+          "docs/modules/terms",
+          "docs/modules/map"
         ]
       },
       {
         "group": "Recipes",
         "pages": [
-          "recipes/oi-and-volume"
+          "docs/recipes/oi-and-volume"
         ]
       },
       {
         "group": "Reference",
         "pages": [
-          "reference/params"
+          "docs/params"
         ]
       }
     ],
