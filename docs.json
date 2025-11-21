@@ -22,7 +22,8 @@
           "terminal/first-dashboard",
           "terminal/split-panes",
           "terminal/tabs",
-          "terminal/left-pane"
+          "terminal/left-pane",
+          "terminal/global-symbol"
         ]
       },
       {
