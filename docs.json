@@ -17,10 +17,9 @@
         ]
       },
       {
-        "group": "Customization",
+        "group": "The Terminal",
         "pages": [
-          "essentials/settings",
-          "essentials/navigation"
+          "terminal/first-dashboard"
         ]
       },
       {
@@ -42,18 +41,7 @@
       }
     ],
     "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
+      "anchors": []
     }
   },
   "navbar": {
